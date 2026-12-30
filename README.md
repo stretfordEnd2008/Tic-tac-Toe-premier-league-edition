@@ -101,4 +101,4 @@ Tic-tac-Toe-premier-league-edition/
 ## Credits
 
 - **Dat Nguyen** – Development of the graphical user interface (GUI) and integration of the game logic into the game engine.
-- **[Himanshu dharmapuri]** – Core game logic and project concept.
+- **Himanshu dharmapuri** – Core game logic and project concept.

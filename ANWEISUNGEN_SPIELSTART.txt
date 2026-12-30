@@ -1,5 +1,0 @@
-Zuerst start_tttple.bat laufen lassen
-
-Wenn .bat-Datei nicht funktioniert, bitte...
-1. GUI_manager.py öffnen mit dem Programm Ihrer Wahl (Visual Studio Code...), aber zuerst Python Interpreter oder Plugin installiert haben.
-2. Die Datei dann ohne Debugging laufen.
